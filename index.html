@@ -202,6 +202,62 @@ body{background:#f6f7fb}
 .chips span{background:#f1f4fb;border-radius:20px;padding:6px 11px;font-size:12px;font-weight:600}
 .help{text-align:center;margin-top:12px;font-size:13px}.help a{color:var(--blue);font-weight:700}
 @media(max-width:700px){.detail-grid{grid-template-columns:1fr}.product img{height:150px}}
+
+/* RICKBYTE visual refresh */
+:root{--blue:#315efb;--dark:#101828;--light:#f7f8fc;--gray:#667085;--green:#25D366}
+body{background:#f7f8fc;color:#111827}
+nav{padding:17px max(5%,calc((100% - 1240px)/2));backdrop-filter:blur(16px);background:#ffffffed;border-bottom:1px solid #e9edf5}
+.logo{letter-spacing:-1.5px;font-size:28px}
+.hero{padding:105px 0 100px;position:relative;overflow:hidden}
+.hero-content{gap:68px}
+.hero h1{letter-spacing:-2.8px}
+.hero p{font-size:16px;max-width:490px}
+.hero-art{border:1px solid #ffffff30;box-shadow:0 30px 80px #0005;transform:rotate(1deg)}
+.hero-art img{width:100%;height:390px;object-fit:cover}
+.btn{border-radius:999px;padding:14px 25px;box-shadow:0 8px 20px #315efb30;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px #315efb40}
+.btn-white{box-shadow:none}
+.trust{padding:34px 0}
+.trust div{border-radius:16px;padding:22px 14px;font-size:13px}
+.trust span{font-size:24px}
+section{padding:76px 0}
+.section-title{margin-bottom:42px}
+.section-title h2{font-size:clamp(27px,3vw,36px);letter-spacing:-1px}
+.section-title p{font-size:15px}
+.category-grid{gap:20px}
+.category{height:220px;border-radius:20px}
+.category img{filter:saturate(.9)}
+.category h3{font-size:17px;padding:42px 20px 19px}
+.products{gap:22px}
+.product{border-radius:19px;box-shadow:0 6px 24px #1018280b;transition:transform .25s,box-shadow .25s}
+.product:hover{transform:translateY(-7px);box-shadow:0 18px 38px #10182818}
+.product img{height:225px;object-fit:cover;background:#f0f2f7}
+.product-info{padding:18px}
+.product-info h3{line-height:1.4;min-height:44px}
+.product-info p{line-height:1.6;min-height:42px}
+.price{color:#101828}
+.add{background:#101828;border-radius:999px;padding:10px 16px;transition:.2s}
+.add:hover{background:var(--blue)}
+.more{font-size:13px}
+.page-head{padding:70px 0}
+.page-head h1{letter-spacing:-1.5px}
+.about-art img{width:100%;height:430px;object-fit:cover}
+.about-text h2{letter-spacing:-1px}
+.value,.mission,.contact-card{border-radius:18px;padding:25px}
+.contact-card h3{font-size:23px}
+.wa-inline{display:inline-flex;align-items:center;gap:9px;color:#128c49!important}
+.wa-inline svg{width:23px;height:23px;color:#25D366}
+.whatsapp-float{position:fixed;right:25px;bottom:25px;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:#25D366;color:#fff;z-index:220;box-shadow:0 9px 28px #128c4970;transition:.2s}
+.whatsapp-float:hover{transform:translateY(-4px) scale(1.04);background:#1ebe5d}
+.whatsapp-float svg{width:34px;height:34px}
+.filters input,.filters select{border-radius:12px;border:1px solid #dfe4ee;padding:14px}
+.filters button{border-radius:999px;padding:11px 18px}
+.cart-panel{box-shadow:-15px 0 50px #10182820}
+.modal-content{border-radius:22px;box-shadow:0 24px 80px #0003}
+footer{padding-top:55px}
+@media(max-width:850px){.hero{padding:68px 0}.hero-art img{height:300px}.category-grid,.products{gap:14px}}
+@media(max-width:550px){.hero{padding:55px 0}.hero h1{letter-spacing:-1.5px}.hero-art img{height:230px}.category{height:155px}.product img{height:155px}.whatsapp-float{width:56px;height:56px;right:17px;bottom:17px}}
+
 </style>
 </head>
 <body>
@@ -349,7 +405,7 @@ body{background:#f6f7fb}
         <p>Phone / WhatsApp:</p>
         <p><a href="tel:01924581007">01924581007</a></p><br>
         <p>Customer Support:</p>
-        <p><a href="https://wa.me/8801924581007" target="_blank" rel="noopener">Chat on WhatsApp →</a></p><br>
+        <p><a class="wa-inline" href="https://wa.me/8801924581007" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.5a10.5 10.5 0 0 1-5.3-1.4l-.4-.2-3.9 1 1-3.8-.2-.4A10.5 10.5 0 1 1 16 26.5Zm5.8-7.8c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.1l-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.7-4.2-3.8-.3-.5.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.1 1.1-1.1 2.6 1.1 3 1.3 3.2c.1.2 2.2 3.4 5.4 4.7 2 .9 2.8 1 3.8.8.6-.1 1.8-.7 2.1-1.5.2-.7.2-1.3.2-1.5s-.3-.2-.6-.4Z"/></svg> Chat on WhatsApp</a></p><br>
         <p>Online Gadget Store · Bangladesh</p>
       </div>
       <div class="contact-card">
@@ -420,6 +476,12 @@ body{background:#f6f7fb}
 <div class="modal" id="detailModal" onclick="if(event.target===this)closeDetail()"><div class="modal-content detail"><button class="close-modal" onclick="closeDetail()" aria-label="Close">✕</button><div id="detailBody" class="detail-grid"></div></div></div>
 <div class="toast" id="toast"></div>
 
+<a class="whatsapp-float" href="https://wa.me/8801924581007" target="_blank" rel="noopener"
+   aria-label="Chat with RICKBYTE on WhatsApp" title="Chat with us on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.27.6 4.48 1.75 6.43L3 29l6.86-1.8a13 13 0 0 0 6.18 1.56h.01c7.13 0 12.94-5.79 12.95-12.91A12.85 12.85 0 0 0 16.04 3Zm0 23.57h-.01a10.7 10.7 0 0 1-5.45-1.49l-.39-.23-4.07 1.07 1.09-3.97-.25-.41a10.66 10.66 0 0 1-1.64-5.64c0-5.9 4.81-10.7 10.73-10.7a10.63 10.63 0 0 1 7.58 3.14 10.63 10.63 0 0 1 3.13 7.58c0 5.91-4.81 10.72-10.72 10.72Zm5.89-8.03c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.21.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.59-.96-.85-1.61-1.9-1.8-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.73-1.75-1-2.39-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.57.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.32c.16.21 2.28 3.48 5.53 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.76.27-1.4.19-1.53-.08-.14-.29-.22-.61-.38Z"/></svg>
+</a>
+
+
 <script>
 /* ---------- PRODUCT ARTWORK (built-in drawings, one per item) ---------- */
 const W='#fff',B='#315efb',D='#101828',G='#cbd5e1';
@@ -453,8 +515,32 @@ function drawing(key,c1,c2,wide){
 }
 
 /* ---------- PRODUCT DATABASE ---------- */
-// To use real photos later, replace any img value with a file path or URL.
-const P=(id,name,cat,price,desc,key,c1,c2)=>({id,name,cat,price,desc,img:drawing(key,c1,c2),photo:`images/product-${id}.jpg`});
+const productPhotos={
+1:"https://cdn.billowshop.com/9ef84dda-32dd-4016-7da3-1c0a824fffb4/img/Producto/95983ac3-ca77-350e-906c-98fcf8bddd6c/1adaptadorapple7-6317ed4b739a4.jpg",
+2:"https://i5.walmartimages.com/seo/Tempered-Glass-Screen-Protector-2-5D-for-Apple-iPhone-16-6-1-Clear_dbeadd4c-00fc-4f62-b1a5-983a51b4ca7e.63fa620cca0a36503123aa9baba75723.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768",
+3:"https://maskice.hr/upload/products/universal_foldable_desk_holder_for_smartphone_2.jpg",
+4:"https://multimedia.bbycastatic.ca/multimedia/products/500x500/176/17630/17630692.jpeg",
+5:"https://www.belkin.com/dw/image/v2/BGBH_PRD/on/demandware.static/-/Sites-master-product-catalog-blk/default/dwe387186a/images/hi-res/a/10b0177c689709d8_CAB004bt2MBK_BoostCharge_Braided_USB-C_to_USB-C_EVN1.jpg?sfrm=png",
+6:"https://assets.kmart.com.au/transform/1c7647dc-46b7-4ff2-b5ac-9b1d7dec4a91/43237753-1?io=transform%3Afit%2Cwidth%3A3840%2Cheight%3A4800&quality=90",
+7:"https://www.luminam.ro/casti-wireless-sport-bluetooth-v5-0-statie-de-incarcare-led-neagra-img-pl0227_2-fd-12.jpg",
+8:"https://listiq.in/assets/white-bg-headphone-B5exBBAy.jpg",
+9:"https://www.gca-global.com/smart_editor/upload/202604171651362029299041.jpg",
+10:"https://i5.walmartimages.com/seo/LLAYOO-15-6-Inch-Laptop-Sleeve-Protective-Case-Soft-Carrying-Zipper-Bag-Cover-Compatible-with-15-6-Notebook-Computer-Ultrabook-Chromebook-Black_7cc4a336-1bff-462f-ba5d-c06f63bc53d9.215935c3023b43d4e1d81de657f3d878.jpeg",
+11:"https://www.wiwu.com/cdn/shop/files/2_44396296-7360-4f1d-8273-179af4d3e569.jpg?v=1778638159",
+12:"https://cdn.leroymerlin.com.br/products/camera_webcam_hd_usb_mini_camera_com_microfone_1570432609_abc9_600x600.jpg",
+13:"https://electroeshop.com/cdn/shop/files/61Tn6OB3GYL.jpg?v=1763007197&width=1200",
+14:"https://thermaltakeusa.com/cdn/shop/files/Dasherextendeddemo.jpg?v=1695064323&width=1445",
+15:"https://image.made-in-china.com/2f0j00TbIkLBucCsqo/Factory-Direct-4-Ports-USB3-0-Hub-5gbps-Portable-Compact-with-Cable.jpg",
+16:"https://images.prom.ua/7165512747_w1280_h640_7165512747.jpg",
+17:"https://api.technodom.kz/f3/api/v1/images/800/800/130153_1asd.jpg",
+18:"https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/101/MTA-184661516/sandisk_sandisk_flashdisk_otg_type_c_64gb_usb_3-1_up_to_150mbps_full05_pgzdv1nh.webp",
+19:"https://img14.360buyimg.com/pop/jfs/t1/187226/38/54437/30564/67500ac6F5294e746/2b018678820341a4.png",
+20:"https://www.chicagomusicexchange.com/cdn/shop/products/gator-accessories-stands-gator-frameworks-10-led-ring-light-stand-w-phone-holder-tripod-base-gfw-ringlighttripd-28173120602247.jpg?v=1649621288&width=1946",
+21:"https://image.badem.shop/base/images/jZ/sY/jZsYPiG_KerqUSaZ.jpg"
+};
+
+// Real product-category photos are used below. Product names in this demo do not specify manufacturer/model numbers, so images are representative of the listed item type.
+const P=(id,name,cat,price,desc,key,c1,c2)=>({id,name,cat,price,desc,img:drawing(key,c1,c2),photo:productPhotos[id]||drawing(key,c1,c2)});
 const products=[
  P(1,"Premium Phone Case","Mobile Accessories",450,"Slim and protective mobile cover.","case","#315efb","#101828"),
  P(2,"9D Tempered Glass","Mobile Accessories",250,"Full-screen protection.","glass","#0ea5e9","#1e3a8a"),
@@ -547,11 +633,20 @@ function renderProducts(){
  if(sort==="name")list.sort((a,b)=>a.name.localeCompare(b.name));
  $("products").innerHTML=list.length?list.map(card).join(""):"<p>No matching products found.</p>";
 }
+const categoryPhotos=[
+ "https://cdn.billowshop.com/9ef84dda-32dd-4016-7da3-1c0a824fffb4/img/Producto/95983ac3-ca77-350e-906c-98fcf8bddd6c/1adaptadorapple7-6317ed4b739a4.jpg",
+ "https://multimedia.bbycastatic.ca/multimedia/products/500x500/176/17630/17630692.jpeg",
+ "https://www.luminam.ro/casti-wireless-sport-bluetooth-v5-0-statie-de-incarcare-led-neagra-img-pl0227_2-fd-12.jpg",
+ "https://www.wiwu.com/cdn/shop/files/2_44396296-7360-4f1d-8273-179af4d3e569.jpg?v=1778638159",
+ "https://electroeshop.com/cdn/shop/files/61Tn6OB3GYL.jpg?v=1763007197&width=1200",
+ "https://api.technodom.kz/f3/api/v1/images/800/800/130153_1asd.jpg",
+ "https://img14.360buyimg.com/pop/jfs/t1/187226/38/54437/30564/67500ac6F5294e746/2b018678820341a4.png"
+];
 function renderStatic(){
- $("categoryGrid").innerHTML=categories.map((c,i)=>`<div class="category" onclick="filterCategory(${i})"><img src="images/category-${i+1}.jpg" data-fb="${drawing(c.key,c.c[0],c.c[1],true)}" onerror="this.onerror=null;this.src=this.dataset.fb" alt="${c.label}"><h3>${c.label}</h3></div>`).join("");
+ $("categoryGrid").innerHTML=categories.map((c,i)=>`<div class="category" onclick="filterCategory(${i})"><img src="${categoryPhotos[i]}" data-fb="${drawing(c.key,c.c[0],c.c[1],true)}" onerror="this.onerror=null;this.src=this.dataset.fb" alt="${c.label}"><h3>${c.label}</h3></div>`).join("");
  $("featured").innerHTML=[19,7,4,13].map(id=>card(products.find(p=>p.id===id))).join("");
- $("heroArt").innerHTML=`<img alt="RICKBYTE gadgets" src="${drawing("watch","#315efb","#0b1b4d",true)}">`;
- $("aboutArt").innerHTML=`<img alt="Smart gadgets" src="${drawing("buds","#8b5cf6","#312e81",true)}">`;
+ $("heroArt").innerHTML=`<img alt="Modern technology workspace" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=90">`;
+ $("aboutArt").innerHTML=`<img alt="Premium technology accessories" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1100&q=90">`;
 }
 
 /* ---------- CART ---------- */
@@ -565,7 +660,7 @@ function updateCart(){
  let total=0;
  $("cartItems").innerHTML=cart.map(it=>{
   const p=products.find(x=>x.id===it.id);total+=p.price*it.qty;
-  return `<div class="cart-item"><img src="${p.img}" alt=""><div><p>${p.name}</p><small>${money(p.price)} × ${it.qty}</small><br><button onclick="changeQty(${p.id},-1)">−</button> <button onclick="changeQty(${p.id},1)">+</button></div></div>`;
+  return `<div class="cart-item"><img src="${p.photo}" data-fb="${p.img}" onerror="this.onerror=null;this.src=this.dataset.fb" alt="${p.name}"><div><p>${p.name}</p><small>${money(p.price)} × ${it.qty}</small><br><button onclick="changeQty(${p.id},-1)">−</button> <button onclick="changeQty(${p.id},1)">+</button></div></div>`;
  }).join("")||"<p>Your cart is empty.</p>";
  $("total").textContent=money(total);
 }
