@@ -819,7 +819,7 @@ function showCart(){$("cart").classList.add("open");$("overlay").classList.add("
 function closeCart(){$("cart").classList.remove("open");$("overlay").classList.remove("show")}
 
 /* ============ CHECKOUT ============ */
-const ORDER_SCRIPT_URL="https://script.google.com/macros/s/AKfycbx3Mi50N_-RgVPqztur802XfoaJfCNal3i49dFGPjRCcVRqEroKyVWhTeTEtCg7nww/exec";
+const ORDER_SCRIPT_URL="https://script.google.com/macros/s/AKfycbzpY1iEgnhfqmY1feEbUpxH1BG3s4n_Jc2b4HRDExsLUtuaU64UcvBTf8X27f15cOf6/exec";
 const cartTotal=()=>cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);
 function checkout(){
  if(!cart.length){showToast("Your cart is empty!");return}
